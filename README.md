@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/mpassgenx.png" alt="Ícone do mpassgenx" width="128" />
+</p>
+
 # mpassgenx
 
 Gerador de senhas seguras em Python + Tkinter com estética Matrix, feito para ambientes Linux leves (IceWM + X11).
