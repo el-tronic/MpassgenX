@@ -1,0 +1,19 @@
+# Bancos locais futuros (gerenciador de senhas)
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Chaves, segredos e backups locais
+*.key
+*.pem
+*.bak
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
